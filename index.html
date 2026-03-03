@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mass Skill Training Foundation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-red-yellow">
+    <div class="bg-squares"></div>
+    <header class="top-bar">
+      <div class="container top-bar-inner">
+        <span class="top-bar-text">Admissions Open 2025–2026 • Skill Training Courses</span>
+        <a href="tel:9025249412" class="top-bar-cta">Call: 90252 49412 / 90924 96152</a>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <div class="brand">
+          <span class="brand-logo">MS</span>
+          <span class="brand-text">
+            <span class="brand-name">Mass Skill Training Foundation</span>
+            <span class="brand-tagline">மாஸ் ஸ்கில் பயிற்சி அறக்கட்டளை</span>
+          </span>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="home-title">
+          <div class="home-title-name">Mass Skill Training Foundation</div>
+          <div class="home-title-tag">மாஸ் ஸ்கில் பயிற்சி அறக்கட்டளை</div>
+        </div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Job‑Oriented Skill Training After 10ᵗʰ Standard</h1>
+          <p>
+            Mass Skill Training Foundation provides practical training in tailoring, embroidery,
+            beauty care, catering and bakery to help students build a secure future and
+            self‑employment opportunities.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Call for Admission</a>
+            <a href="courses.html" class="btn btn-ghost">View Courses</a>
+          </div>
+          <div class="hero-highlights">
+            <div>
+              <span class="highlight-number">10ᵗʰ</span>
+              <span class="highlight-label">Minimum Study</span>
+            </div>
+            <div>
+              <span class="highlight-number">2025–26</span>
+              <span class="highlight-label">Admission Year</span>
+            </div>
+            <div>
+              <span class="highlight-number">2+</span>
+              <span class="highlight-label">Training Courses</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Quick Admission Enquiry</h2>
+          <form class="enquiry-form" action="save_enquiry.php" method="POST">
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Phone / WhatsApp
+              <input type="tel" name="phone" placeholder="90252 49412" />
+            </label>
+            <label>
+              Interested Course
+              <select name="program">
+                <option value="">Select a course</option>
+                <option>Tailoring Training</option>
+                <option>Embroidery</option>
+                <option>Beauty Care</option>
+                <option>Catering</option>
+                <option>Bakery</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Submit Enquiry</button>
+            <p class="form-note">Our team will call you with course details and timings.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container split">
+        <div>
+          <h2>Contact & Admissions</h2>
+          <p>Call us for course details, timings, and admission guidance.</p>
+          <ul class="contact-list">
+            <li>
+              <strong>Address:</strong> 3/351, Mariyamman Kovil Backside, South Palpannaichery,
+              Nagapattinam – 611003
+            </li>
+            <li><strong>Phone:</strong> 90252 49412 / 90924 96152</li>
+            <li><strong>Language:</strong> Tamil medium guidance available</li>
+            <li><strong>Office Hours:</strong> Mon – Sat, 9:00 AM – 5:00 PM</li>
+          </ul>
+        </div>
+        <div>
+          <form class="contact-form">
+            <label>
+              Full Name
+              <input type="text" name="fullName" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="How can we help you?"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="form-note">
+              This is a demo form. Connect it to WhatsApp or email for live enquiries.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Mass Skill Training Foundation. All rights reserved.</p>
+        <p class="footer-small">
+          Designed for demo purposes. Update content as per official institute documents.
+        </p>
+        <div class="social-links">
+          <a
+            class="youtube-link"
+            href="https://www.youtube.com/@massskilltrainingfoundation"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 5 12 5 12 5s-6 0-7.7.3a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9C6 19 12 19 12 19s6 0 7.7-.3a2.7 2.7 0 0 0 1.9-1.9C22 15.1 22 12 22 12s0-3.1-.4-4.8Z"
+              />
+              <path d="m10 15 4-3-4-3v6Z" />
+            </svg>
+            <span>YouTube Channel</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
